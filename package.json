@@ -11,7 +11,8 @@
         "build": "webpack --mode production",
         "test": "jest",
         "lint": "eslint src --max-warnings 287",
-        "scan-translations": "pnpx jest ./tests/i18nScan.test.js"
+        "scan-translations": "pnpx jest ./tests/i18nScan.test.js",
+        "deploy": "cf deploy ./build"
     },
     "engines": {
         "node": ">=22",
