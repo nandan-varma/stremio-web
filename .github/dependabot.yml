@@ -1,8 +1,11 @@
 version: 2
-# Check for outdated actions
 updates:
   - package-ecosystem: "github-actions"
     directory: "/"
-    # Check for updates every Monday
     schedule:
-      interval: "weekly"
+      interval: "monthly"
+    open-pull-requests-limit: 5
+    groups:
+      github-actions:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
